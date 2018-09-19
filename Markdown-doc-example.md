@@ -4,6 +4,7 @@
 * [Usage](#usage)
 * [Commands](#commands)
   * [`greet help`](#commands_help)
+  * [`greet nobody`](#commands_nobody)
   * [`greet somebody`](#commands_somebody)
     * [`greet somebody new`](#commands_somebody_new)
     * [`greet somebody old`](#commands_somebody_old)
@@ -44,6 +45,14 @@ Eget duis at tellus at urna condimentum mattis. Sem et tortor consequat id porta
 `greet [command] help`
 
 Shows a list of commands or help for one command
+
+***
+
+### <a name="commands_nobody"></a> `greet nobody` - greet nobody
+
+`greet nobody [arguments...]`
+
+This command prints no output. There is no need to greet nobody. This command is provided to show what a short description looks like in line with longer descriptions.
 
 ***
 
