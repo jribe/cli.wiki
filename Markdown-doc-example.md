@@ -13,10 +13,11 @@ Purus faucibus ornare suspendisse sed nisi lacus. Dignissim cras tincidunt lobor
 Eget duis at tellus at urna condimentum mattis. Sem et tortor consequat id porta nibh venenatis cras sed. Sit amet nulla facilisi morbi tempus iaculis urna. Diam maecenas sed enim ut sem viverra aliquet eget sit. Sed adipiscing diam donec adipiscing tristique risus. Nunc mi ipsum faucibus vitae aliquet nec ullamcorper. Eu scelerisque felis imperdiet proin fermentum leo vel. Massa ultricies mi quis hendrerit dolor magna. Consequat nisl vel pretium lectus quam. Nunc pulvinar sapien et ligula ullamcorper malesuada proin. Nisi vitae suscipit tellus mauris a. Arcu cursus vitae congue mauris rhoncus aenean. Nunc faucibus a pellentesque sit amet. Venenatis lectus magna fringilla urna porttitor rhoncus dolor purus non. Tristique et egestas quis ipsum suspendisse ultrices. Scelerisque felis imperdiet proin fermentum leo vel. Ipsum nunc aliquet bibendum enim facilisis gravida neque convallis a. Enim lobortis scelerisque fermentum dui faucibus in ornare quam viverra. Non curabitur gravida arcu ac tortor dignissim convallis aenean et.
 
 * [Usage](#usage)
-* [`greet help`](#commands_help)
-* [`greet somebody`](#commands_somebody)
-* [`greet somebody new`](#commands_somebody_new)
-* [`greet somebody old`](#commands_somebody_old)
+* [Commands](#commands)
+  * [`greet help`](#commands_help)
+  * [`greet somebody`](#commands_somebody)
+    * [`greet somebody new`](#commands_somebody_new)
+    * [`greet somebody old`](#commands_somebody_old)
 * [Authors](#authors)
 * [Copyright](#copyright)
 
@@ -33,13 +34,17 @@ Eget duis at tellus at urna condimentum mattis. Sem et tortor consequat id porta
 * `--help`, `-h`: show help
 * `--version`, `-v`: print the version
 
-## <a name="commands_help"></a> `greet help`
+## <a name="commands"></a> Commands
+
+### <a name="commands_help"></a> `greet help`
 
 `greet [command] help`
 
 Shows a list of commands or help for one command
 
-## <a name="commands_somebody"></a> `greet somebody` - greet a person
+***
+
+### <a name="commands_somebody"></a> `greet somebody` - greet a person
 
 `greet somebody [options] command [command options] [arguments...]`
 
@@ -47,16 +52,18 @@ Greets a person, known or unknown.
 
 Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Nunc scelerisque viverra mauris in aliquam sem fringilla ut. Egestas diam in arcu cursus euismod quis viverra. Amet nisl purus in mollis nunc sed id. Sed libero enim sed faucibus turpis in eu mi. Enim tortor at auctor urna. Magna fermentum iaculis eu non. Viverra ipsum nunc aliquet bibendum. Tellus pellentesque eu tincidunt tortor. Egestas fringilla phasellus faucibus scelerisque eleifend donec pretium vulputate. Odio facilisis mauris sit amet massa vitae tortor. Et tortor at risus viverra adipiscing at in tellus. Leo duis ut diam quam nulla porttitor massa id neque. Ultricies tristique nulla aliquet enim.
 
-### Commands
+#### Commands
 
 * [`new`](#commands_somebody_new): greet an unknown person
 * [`old`](#commands_somebody_old): greet a known person
 
-### Options
+#### Options
 
 * `--gruff`: makes the greeting gruff
 
-## <a name="commands_somebody_new"></a> `greet somebody new` - great an unknown person
+***
+
+### <a name="commands_somebody_new"></a> `greet somebody new` - great an unknown person
 
 `greet somebody new [arguments...]`
 
@@ -64,7 +71,9 @@ old creates a greeting that is appropriate for a person that you don't already k
 
 Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Nunc scelerisque viverra mauris in aliquam sem fringilla ut. Egestas diam in arcu cursus euismod quis viverra. Amet nisl purus in mollis nunc sed id. Sed libero enim sed faucibus turpis in eu mi. Enim tortor at auctor urna. Magna fermentum iaculis eu non. Viverra ipsum nunc aliquet bibendum. Tellus pellentesque eu tincidunt tortor. Egestas fringilla phasellus faucibus scelerisque eleifend donec pretium vulputate. Odio facilisis mauris sit amet massa vitae tortor. Et tortor at risus viverra adipiscing at in tellus. Leo duis ut diam quam nulla porttitor massa id neque. Ultricies tristique nulla aliquet enim.
 
-## <a name="commands_somebody_old"></a> `greet somebody old` - great a known person
+***
+
+### <a name="commands_somebody_old"></a> `greet somebody old` - great a known person
 
 `greet somebody old [arguments...]`
 
