@@ -1,5 +1,17 @@
 # greet 0.1.0 - Generate greetings on the fly!
 
+* [Description](#description)
+* [Usage](#usage)
+* [Commands](#commands)
+  * [`greet help`](#commands_help)
+  * [`greet somebody`](#commands_somebody)
+    * [`greet somebody new`](#commands_somebody_new)
+    * [`greet somebody old`](#commands_somebody_old)
+* [Authors](#authors)
+* [Copyright](#copyright)
+
+## <a name="description"></a> Description
+
 greet is a new application that generates greetings with a socially-appropriate tone, so you don't have to waste energy memorizing all the options!
 
 Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Nunc scelerisque viverra mauris in aliquam sem fringilla ut. Egestas diam in arcu cursus euismod quis viverra. Amet nisl purus in mollis nunc sed id. Sed libero enim sed faucibus turpis in eu mi. Enim tortor at auctor urna. Magna fermentum iaculis eu non. Viverra ipsum nunc aliquet bibendum. Tellus pellentesque eu tincidunt tortor. Egestas fringilla phasellus faucibus scelerisque eleifend donec pretium vulputate. Odio facilisis mauris sit amet massa vitae tortor. Et tortor at risus viverra adipiscing at in tellus. Leo duis ut diam quam nulla porttitor massa id neque. Ultricies tristique nulla aliquet enim.
@@ -11,15 +23,6 @@ Cursus vitae congue mauris rhoncus aenean vel elit. Est ullamcorper eget nulla f
 Purus faucibus ornare suspendisse sed nisi lacus. Dignissim cras tincidunt lobortis feugiat vivamus at augue eget arcu. Augue lacus viverra vitae congue eu consequat ac. Semper risus in hendrerit gravida. Praesent semper feugiat nibh sed pulvinar. Sodales ut etiam sit amet nisl. Cursus sit amet dictum sit amet justo donec. Ac feugiat sed lectus vestibulum mattis ullamcorper velit sed ullamcorper. Augue interdum velit euismod in pellentesque massa placerat. Nec nam aliquam sem et tortor consequat. Vel facilisis volutpat est velit egestas. Semper risus in hendrerit gravida rutrum quisque non tellus. Lacus viverra vitae congue eu consequat ac felis donec. Elit ullamcorper dignissim cras tincidunt lobortis feugiat. Odio eu feugiat pretium nibh ipsum. Adipiscing enim eu turpis egestas pretium aenean pharetra. Egestas fringilla phasellus faucibus scelerisque eleifend donec. Tempor id eu nisl nunc mi ipsum faucibus vitae. Lacus viverra vitae congue eu consequat. Viverra nam libero justo laoreet sit amet cursus sit amet.
 
 Eget duis at tellus at urna condimentum mattis. Sem et tortor consequat id porta nibh venenatis cras sed. Sit amet nulla facilisi morbi tempus iaculis urna. Diam maecenas sed enim ut sem viverra aliquet eget sit. Sed adipiscing diam donec adipiscing tristique risus. Nunc mi ipsum faucibus vitae aliquet nec ullamcorper. Eu scelerisque felis imperdiet proin fermentum leo vel. Massa ultricies mi quis hendrerit dolor magna. Consequat nisl vel pretium lectus quam. Nunc pulvinar sapien et ligula ullamcorper malesuada proin. Nisi vitae suscipit tellus mauris a. Arcu cursus vitae congue mauris rhoncus aenean. Nunc faucibus a pellentesque sit amet. Venenatis lectus magna fringilla urna porttitor rhoncus dolor purus non. Tristique et egestas quis ipsum suspendisse ultrices. Scelerisque felis imperdiet proin fermentum leo vel. Ipsum nunc aliquet bibendum enim facilisis gravida neque convallis a. Enim lobortis scelerisque fermentum dui faucibus in ornare quam viverra. Non curabitur gravida arcu ac tortor dignissim convallis aenean et.
-
-* [Usage](#usage)
-* [Commands](#commands)
-  * [`greet help`](#commands_help)
-  * [`greet somebody`](#commands_somebody)
-    * [`greet somebody new`](#commands_somebody_new)
-    * [`greet somebody old`](#commands_somebody_old)
-* [Authors](#authors)
-* [Copyright](#copyright)
 
 ## <a name="usage"></a> Usage
 
